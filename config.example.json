@@ -1,0 +1,22 @@
+{
+    "zoom": {
+        "account_id": "YOUR_ZOOM_ACCOUNT_ID",
+        "client_id": "YOUR_ZOOM_CLIENT_ID",
+        "client_secret": "YOUR_ZOOM_CLIENT_SECRET"
+    },
+    "storage": {
+        "base_path": "/path/to/your/backup/folder",
+        "min_free_space_gb": 5
+    },
+    "download": {
+        "chunk_size_mb": 8,
+        "max_retries": 5,
+        "retry_delay_sec": 10,
+        "rate_limit_delay": 0.1,
+        "timeout_sec": 60
+    },
+    "scan": {
+        "start_date": "2020-01-01",
+        "end_date": null
+    }
+}
